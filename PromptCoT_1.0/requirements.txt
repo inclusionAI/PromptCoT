@@ -3,7 +3,7 @@ aiohttp==3.10.5
 aiohttp-jinja2==1.6
 cmake==3.30.3
 fastapi==0.115.8
-filelock==3.13.1
+filelock==4.3.0
 lm-format-enforcer==0.10.1
 ninja==1.11.1.1
 numpy==1.23.5
