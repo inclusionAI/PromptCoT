@@ -132,7 +132,7 @@ python-multipart==0.0.20
 pytz==2025.1
 PyYAML==6.0.2
 pyzmq==26.3.0
-ray==2.40.0
+ray==2.57.0
 referencing==0.36.2
 regex==2024.11.6
 requests==2.32.3
