@@ -15,7 +15,7 @@ psutil==5.9.0
 py-cpuinfo==9.0.0
 pydantic==2.10.6
 pydantic_core==2.27.2
-ray==2.36.1
+ray==2.57.0
 requests==2.32.3
 requests-oauthlib==2.0.0
 sentencepiece==0.2.0
